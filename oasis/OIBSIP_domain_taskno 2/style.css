@@ -1,0 +1,103 @@
+/* Basic reset and base */
+body {
+  background: #f4f4f9;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 650px;
+  margin: 30px auto;
+  background: #fff;
+  box-shadow: 0 0 8px #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* Header with flex container */
+header {
+  background: #e3f2fd;
+  padding: 25px 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text-content {
+  max-width: 60%;
+}
+
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2196f3;
+  margin-left: 20px;
+}
+
+h1 {
+  margin: 0 0 10px 0;
+  color: #1565c0;
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+section {
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+h2 {
+  color: #1976d2;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+}
+
+ul {
+  padding-left: 18px;
+  margin-top: 0;
+}
+
+.project-card {
+  background: #f1f8e9;
+  border-left: 4px solid #43a047;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  border-radius: 3px;
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  padding: 12px 0;
+  background: #e3f2fd;
+  border-radius: 0 0 8px 8px;
+  margin-top: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 700px) {
+  .container {
+    margin: 10px;
+    padding: 10px;
+  }
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .text-content {
+    max-width: 100%;
+  }
+  .profile-img {
+    width: 80px;
+    height: 80px;
+    margin: 15px 0 0 0;
+  }
+}
